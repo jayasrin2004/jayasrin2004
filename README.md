@@ -64,7 +64,7 @@ ECE_Engineer jayasri = {
 - 🔍 Developed an automated system to segregate garbage into **wet, dry, and metallic** categories
 - 📊 Implemented **bin-level monitoring** using sensors with real-time status tracking
 - 🧠 Applied systematic categorization logic for intelligent waste classification
-- **Tech:** Arduino | IR Sensors | Inductive Proximity Sensor | Servo Motor
+- **Tech:** Arduino  
 
 ---
 
